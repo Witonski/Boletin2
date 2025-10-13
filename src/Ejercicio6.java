@@ -1,3 +1,10 @@
+/*
+Realizar un programa que lea el número de alumnos que hay en una clase.
+A continuación debe leer la nota de cada uno de ellos
+en un examen y nos debe informar del número de suspensos y aprobados,
+así como los porcentajes.
+ */
+
 import java.util.Scanner;
 
 public class Ejercicio6 {
