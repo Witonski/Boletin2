@@ -64,3 +64,68 @@ public class Ejercicio4 {
 
     }
 }
+
+/*
+Segunda opción del código de diferente alumno corregido por la IA.
+
+import java.util.Random; // (Asumimos que no usa Math.random() + 1 en la versión final)
+
+public class Ejercicio4 {
+
+    // 🚨 Definir la constante de intentos. Se infiere del código original (MAX_INTENTOS)
+    public static final int MAX_INTENTOS = 5;
+
+    public static void main(String[] args) {
+
+        // 1. GENERACIÓN DEL NÚMERO SECRETO
+        // La variable 'random' almacena el número secreto entre 1 y 100.
+        // ASUMIMOS que se usa el método Math.random() o similar para generar el secreto.
+        // (int) (Math.random() * 100) + 1;
+        int random = 55; // Reemplazar con el generador aleatorio real o el método de la aplicación
+
+        int n1 = 0; // Almacena la entrada del usuario. Se inicializa a un valor fuera de rango.
+        int error = 0; // Esta variable cuenta los intentos (fallos).
+
+        // Bucle principal: El juego debe repetirse hasta que se gane o se agoten los intentos.
+        // Se inicializa un 'do' solo para la primera lectura.
+
+        System.out.println("Introduce un número entre 1 y 100: ");
+
+        // El bucle de juego principal (corrección lógica)
+        while (n1 != random && error < MAX_INTENTOS) {
+
+            // 🚨 Reemplazamos la lectura de MiEntradaSalida por un simple Scanner para hacer el código funcional.
+            // Si usa MiEntradaSalida, debe ser: n1 = MiEntradaSalida.leerEnteroPositivo("...");
+            java.util.Scanner sc = new java.util.Scanner(System.in);
+            n1 = sc.nextInt();
+
+            // 2. VALIDACIÓN DE RANGO (El requisito del ejercicio)
+            if (n1 < 1 || n1 > 100) {
+                System.out.println("El numero debe estar entre 1 y 100.");
+                error++; // Contabiliza como fallo
+            }
+
+            // 3. COMPROBACIÓN DEL NÚMERO
+            else {
+                if (random == n1) {
+                    System.out.println("Has acertado. ¡Felicidades!");
+                    break; // Salir del bucle al acertar
+                } else if (random > n1) {
+                    System.out.println("El número secreto es mas grande.");
+                } else { // random < n1
+                    System.out.println("El número secreto es mas pequeño.");
+                }
+                error++; // Solo cuenta como fallo si el número es válido pero incorrecto
+            }
+        } // Fin del while
+
+        // 4. RESULTADO FINAL
+        if (n1 == random) {
+            // Ya se mostró el mensaje de "Felicidades" dentro del bucle
+        } else if (error >= MAX_INTENTOS) {
+            System.out.println("Has fallado. Intentalo de nuevo. El numero secreto era " + random);
+        }
+    }
+}
+
+ */
