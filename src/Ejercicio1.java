@@ -50,6 +50,9 @@ y los muestre por pantalla ordenados de menor a mayor.
                 System.out.print(num1 + ", " + num2);
             } else {
                 // El orden es: num3, num2, num1
+
+
+
                 System.out.print(num2 + ", " + num1);
 
             }
